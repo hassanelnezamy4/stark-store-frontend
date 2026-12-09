@@ -45,7 +45,7 @@ input::placeholder { color: #6B7280; }
 `
 if (!document.head.querySelector('style[data-stark]')) { style.setAttribute('data-stark','1'); document.head.appendChild(style) }
 
-const API = 'http://127.0.0.1:8000/api'
+const API = 'https://stark-store-backend-production.up.railway.app'
 
 const SOCIAL = {
   whatsapp: '201129425546',
